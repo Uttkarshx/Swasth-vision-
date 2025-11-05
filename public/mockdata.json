@@ -1,0 +1,279 @@
+{
+  "data": [
+    {
+      "region": "Lucknow",
+      "rainfall": 190,
+      "temperature": 31,
+      "waterQuality": 45,
+      "diseaseCases": 22,
+      "predictedRisk": "High",
+      "latitude": 26.8467,
+      "longitude": 80.9462,
+      "lastUpdated": "2025-11-05T10:00:00Z"
+    },
+    {
+      "region": "Patna",
+      "rainfall": 210,
+      "temperature": 28,
+      "waterQuality": 38,
+      "diseaseCases": 35,
+      "predictedRisk": "High",
+      "latitude": 25.5941,
+      "longitude": 85.1376,
+      "lastUpdated": "2025-11-05T10:15:00Z"
+    },
+    {
+      "region": "Jaipur",
+      "rainfall": 75,
+      "temperature": 35,
+      "waterQuality": 62,
+      "diseaseCases": 8,
+      "predictedRisk": "Low",
+      "latitude": 26.9124,
+      "longitude": 75.7873,
+      "lastUpdated": "2025-11-05T09:45:00Z"
+    },
+    {
+      "region": "Mumbai",
+      "rainfall": 280,
+      "temperature": 30,
+      "waterQuality": 52,
+      "diseaseCases": 18,
+      "predictedRisk": "Medium",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "lastUpdated": "2025-11-05T10:30:00Z"
+    },
+    {
+      "region": "Delhi",
+      "rainfall": 120,
+      "temperature": 25,
+      "waterQuality": 55,
+      "diseaseCases": 12,
+      "predictedRisk": "Low",
+      "latitude": 28.7041,
+      "longitude": 77.1025,
+      "lastUpdated": "2025-11-05T10:00:00Z"
+    },
+    {
+      "region": "Kolkata",
+      "rainfall": 260,
+      "temperature": 29,
+      "waterQuality": 35,
+      "diseaseCases": 42,
+      "predictedRisk": "High",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "lastUpdated": "2025-11-05T10:20:00Z"
+    },
+    {
+      "region": "Chennai",
+      "rainfall": 150,
+      "temperature": 32,
+      "waterQuality": 48,
+      "diseaseCases": 15,
+      "predictedRisk": "Medium",
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "lastUpdated": "2025-11-05T10:10:00Z"
+    },
+    {
+      "region": "Bangalore",
+      "rainfall": 95,
+      "temperature": 28,
+      "waterQuality": 70,
+      "diseaseCases": 5,
+      "predictedRisk": "Low",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "lastUpdated": "2025-11-05T09:50:00Z"
+    },
+    {
+      "region": "Hyderabad",
+      "rainfall": 110,
+      "temperature": 30,
+      "waterQuality": 65,
+      "diseaseCases": 9,
+      "predictedRisk": "Low",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "lastUpdated": "2025-11-05T10:05:00Z"
+    },
+    {
+      "region": "Pune",
+      "rainfall": 140,
+      "temperature": 27,
+      "waterQuality": 72,
+      "diseaseCases": 6,
+      "predictedRisk": "Low",
+      "latitude": 18.5204,
+      "longitude": 73.8567,
+      "lastUpdated": "2025-11-05T09:55:00Z"
+    },
+    {
+      "region": "Ahmedabad",
+      "rainfall": 85,
+      "temperature": 34,
+      "waterQuality": 58,
+      "diseaseCases": 11,
+      "predictedRisk": "Medium",
+      "latitude": 23.0225,
+      "longitude": 72.5714,
+      "lastUpdated": "2025-11-05T10:12:00Z"
+    },
+    {
+      "region": "Varanasi",
+      "rainfall": 220,
+      "temperature": 26,
+      "waterQuality": 32,
+      "diseaseCases": 48,
+      "predictedRisk": "High",
+      "latitude": 25.3176,
+      "longitude": 82.9989,
+      "lastUpdated": "2025-11-05T10:25:00Z"
+    },
+    {
+      "region": "Guwahati",
+      "rainfall": 250,
+      "temperature": 24,
+      "waterQuality": 40,
+      "diseaseCases": 38,
+      "predictedRisk": "High",
+      "latitude": 26.1445,
+      "longitude": 91.7362,
+      "lastUpdated": "2025-11-05T10:18:00Z"
+    },
+    {
+      "region": "Kochi",
+      "rainfall": 270,
+      "temperature": 30,
+      "waterQuality": 50,
+      "diseaseCases": 20,
+      "predictedRisk": "Medium",
+      "latitude": 9.9312,
+      "longitude": 76.2673,
+      "lastUpdated": "2025-11-05T10:22:00Z"
+    },
+    {
+      "region": "Chandigarh",
+      "rainfall": 100,
+      "temperature": 23,
+      "waterQuality": 68,
+      "diseaseCases": 7,
+      "predictedRisk": "Low",
+      "latitude": 30.7333,
+      "longitude": 76.7833,
+      "lastUpdated": "2025-11-05T10:08:00Z"
+    },
+    {
+      "region": "Nagpur",
+      "rainfall": 115,
+      "temperature": 31,
+      "waterQuality": 60,
+      "diseaseCases": 13,
+      "predictedRisk": "Medium",
+      "latitude": 21.1458,
+      "longitude": 79.0882,
+      "lastUpdated": "2025-11-05T10:14:00Z"
+    },
+    {
+      "region": "Indore",
+      "rainfall": 105,
+      "temperature": 33,
+      "waterQuality": 64,
+      "diseaseCases": 10,
+      "predictedRisk": "Medium",
+      "latitude": 22.7196,
+      "longitude": 75.8577,
+      "lastUpdated": "2025-11-05T10:06:00Z"
+    },
+    {
+      "region": "Srinagar",
+      "rainfall": 180,
+      "temperature": 15,
+      "waterQuality": 75,
+      "diseaseCases": 3,
+      "predictedRisk": "Low",
+      "latitude": 34.0837,
+      "longitude": 74.7973,
+      "lastUpdated": "2025-11-05T09:40:00Z"
+    },
+    {
+      "region": "Bhopal",
+      "rainfall": 125,
+      "temperature": 29,
+      "waterQuality": 56,
+      "diseaseCases": 14,
+      "predictedRisk": "Medium",
+      "latitude": 23.1815,
+      "longitude": 77.4104,
+      "lastUpdated": "2025-11-05T10:11:00Z"
+    },
+    {
+      "region": "Ranchi",
+      "rainfall": 170,
+      "temperature": 27,
+      "waterQuality": 50,
+      "diseaseCases": 16,
+      "predictedRisk": "Medium",
+      "latitude": 23.3441,
+      "longitude": 85.3096,
+      "lastUpdated": "2025-11-05T10:16:00Z"
+    },
+    {
+      "region": "Amritsar",
+      "rainfall": 95,
+      "temperature": 24,
+      "waterQuality": 66,
+      "diseaseCases": 8,
+      "predictedRisk": "Low",
+      "latitude": 31.634,
+      "longitude": 74.8711,
+      "lastUpdated": "2025-11-05T09:52:00Z"
+    },
+    {
+      "region": "Visakhapatnam",
+      "rainfall": 200,
+      "temperature": 31,
+      "waterQuality": 54,
+      "diseaseCases": 19,
+      "predictedRisk": "Medium",
+      "latitude": 17.6869,
+      "longitude": 83.2185,
+      "lastUpdated": "2025-11-05T10:23:00Z"
+    },
+    {
+      "region": "Coimbatore",
+      "rainfall": 130,
+      "temperature": 31,
+      "waterQuality": 68,
+      "diseaseCases": 11,
+      "predictedRisk": "Low",
+      "latitude": 11.0081,
+      "longitude": 76.9124,
+      "lastUpdated": "2025-11-05T10:02:00Z"
+    },
+    {
+      "region": "Mysore",
+      "rainfall": 110,
+      "temperature": 28,
+      "waterQuality": 72,
+      "diseaseCases": 6,
+      "predictedRisk": "Low",
+      "latitude": 12.2958,
+      "longitude": 76.6394,
+      "lastUpdated": "2025-11-05T09:58:00Z"
+    },
+    {
+      "region": "Thiruvananthapuram",
+      "rainfall": 290,
+      "temperature": 29,
+      "waterQuality": 48,
+      "diseaseCases": 22,
+      "predictedRisk": "High",
+      "latitude": 8.5241,
+      "longitude": 76.9366,
+      "lastUpdated": "2025-11-05T10:29:00Z"
+    }
+  ]
+}
